@@ -20,7 +20,7 @@ Before using GitHub, prepare the following:
 
 ## Step 1. Create a GitHub Account
 
-1. Go to https://github.com
+1. Go to the GitHub website : https://github.com
 2. Click **Sign up**.
 3. Enter your email address.
 4. Complete the registration process.
@@ -39,6 +39,8 @@ If you prefer Korean, you can use your browser's built-in translation feature or
 
 After signing in,
 
-click the **+** icon in the upper-right corner.
+click the **+** icon in the upper-right corner.<img width="546" height="88" alt="+" src="https://github.com/user-attachments/assets/b065da66-e847-4713-8ebd-8d75223eb71b" />
 
-Then select **New repository**.
+
+Then select **New repository**.<img width="201" height="308" alt="rep" src="https://github.com/user-attachments/assets/58a79078-98e0-4289-b788-cafac69a0325" />
+
